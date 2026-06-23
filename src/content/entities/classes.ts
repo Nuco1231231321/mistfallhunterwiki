@@ -24,6 +24,33 @@ export const classPages: EntityPage[] = [
       "Mercenary is strong for learning solo runs because mistakes are easier to understand. If you die, the cause is often route greed, bad timing, or overcommitting rather than a complex class mechanic.",
     teamValue:
       "In teams, Mercenary gives the group a frontline anchor. A Mercenary can hold attention, open safe melee pressure, and create space for ranged or support teammates.",
+    sections: [
+      {
+        heading: "Who Should Play Mercenary",
+        body:
+          "Mercenary is the right first pick when you want Mistfall Hunter to feel readable. The class gives you a clear job in every run: take space carefully, trade only when the route supports it, and protect the extraction objective. It is especially useful for players coming from action RPGs who understand melee timing but are new to extraction pressure. If you are still learning how quickly a profitable run can become a lost kit, Mercenary gives you the least confusing feedback loop."
+      },
+      {
+        heading: "Early Run Plan",
+        body:
+          "Start Mercenary runs with a simple objective such as learning one route, practicing a boss approach, or extracting with a small resource target. Bring a defensive setup first, then add heavier pressure only after you know the route. Your first few minutes should be about reading sound, sightlines, and escape routes. If the run already has value, stop treating your armor as permission to chase another fight."
+      },
+      {
+        heading: "Skills, Talents, and Gear Direction",
+        body:
+          "Official and Steam descriptions confirm Mistfall Hunter combines skills, talents, and gear for each class, but exact launch values remain patch-sensitive. For Mercenary, the practical direction is survivability first, then melee consistency, then punish power. Prioritize anything that helps you survive a mistake, recover stamina or tempo, and reset after a short trade. Avoid building around one unverified damage number before stable launch data exists."
+      },
+      {
+        heading: "Matchups and Route Decisions",
+        body:
+          "Mercenary is comfortable when enemies must enter your space, but it becomes less comfortable when ranged pressure forces you to chase. Against Sorcerer or Blackarrow-style pressure, use cover and route discipline rather than walking across open ground. Against Shadowstrix-style burst, keep trades short and do not let mobility bait you away from extraction. In teams, ask your ranged or support partner to convert the space you create instead of trying to do every job alone."
+      },
+      {
+        heading: "Upgrade Priorities",
+        body:
+          "Upgrade Mercenary only after you know which problem is costing runs. If you die while learning routes, spend on survivability and cheaper fallback kits. If you survive fights but fail to finish objectives, improve weapon consistency. If you win trades but lose the extraction, upgrade nothing until your route discipline improves. The safest Mercenary progression path is not the most expensive gear path; it is the path that makes repeated exits more reliable."
+      }
+    ],
     tables: [
       {
         title: "Mercenary Weapon and Build Fit",
@@ -115,6 +142,33 @@ export const classPages: EntityPage[] = [
       "Sorcerer can work solo when the route gives enough space to scout and reset. It becomes harder when the map forces tight corners or repeated close-range pressure.",
     teamValue:
       "In teams, Sorcerer works best behind a frontline or alongside support. The class can add ranged pressure while another player controls space.",
+    sections: [
+      {
+        heading: "Who Should Play Sorcerer",
+        body:
+          "Sorcerer is for players who want to win fights before they become messy melee trades. It fits users searching for best class, high damage, ranged control, and PvPvE flexibility. The class can feel powerful because it pressures monsters and players from safer space, but that power depends on positioning. If you panic when a fight collapses into close range, Sorcerer can lose value quickly."
+      },
+      {
+        heading: "First Route Plan",
+        body:
+          "A Sorcerer route should begin with space. Choose paths where you can see danger early, break line of sight when needed, and avoid being trapped in a corner. Your goal is not to spend every spell as soon as possible; your goal is to start pressure from a position that lets you reset. If your route forces repeated close-range contact, lower the gear risk or switch to a class with more forgiving trades."
+      },
+      {
+        heading: "Skill and Talent Priorities",
+        body:
+          "Sorcerer should be treated as a high-upside class for players who can keep fights at range, but current public rankings are not official balance proof. Build around range control, reliable pressure, and escape timing before chasing exact spell numbers. Talents and affixes should support uptime, survivability after a failed cast window, and the ability to punish grouped enemies without standing still too long."
+      },
+      {
+        heading: "Solo and Team Decision Rules",
+        body:
+          "Solo Sorcerer players should avoid routes where every fight starts after an enemy has already closed distance. Team Sorcerer players should stay behind a frontline and let support or melee teammates create the time needed to cast safely. If the enemy team starts diving you first, your job changes from dealing damage to surviving the first collapse. A good Sorcerer run often comes from one controlled reset, not one perfect burst."
+      },
+      {
+        heading: "Upgrade Priorities",
+        body:
+          "Sorcerer upgrades should support pressure windows and survival after those windows close. Prioritize gear that lets you keep distance, recover after a missed engage, or continue pressure without standing in unsafe space. Avoid spending resources on a pure damage setup if you still die whenever enemies reach melee range. The class has high upside, but that upside only matters when your route gives you time to use it."
+      }
+    ],
     tables: [
       {
         title: "Sorcerer Weapon and Build Fit",
@@ -195,6 +249,33 @@ export const classPages: EntityPage[] = [
       "Blackarrow has the clearest solo identity because scouting and range reduce forced mistakes. A solo Blackarrow should treat map knowledge as part of the build.",
     teamValue:
       "In teams, Blackarrow can scout ahead, pressure from distance, and help the group avoid walking blind into a bad fight.",
+    sections: [
+      {
+        heading: "Who Should Play Blackarrow",
+        body:
+          "Blackarrow is the best fit for players who think like scouts. If you want to know where danger is before committing, this class gives your decisions more time. Search results around solo classes and solo builds often highlight ranged pressure and scouting because solo players cannot rely on a teammate to recover bad positioning. Blackarrow should be chosen for information and route control, not only for damage."
+      },
+      {
+        heading: "Solo Route Plan",
+        body:
+          "A solo Blackarrow route should prioritize open sightlines, early extraction choices, and the ability to avoid fights that do not serve the objective. Use range to identify enemies before they can force a close trade. If a fight begins in a tight space, the class loses part of its advantage. The safest Blackarrow player is not the one who shoots everything first; it is the one who knows which targets are not worth revealing position for."
+      },
+      {
+        heading: "Weapon, Skill, and Affix Direction",
+        body:
+          "Longbow is the cleanest weapon direction because it matches Blackarrow's scouting role. Until launch values are stable, prioritize affixes and talents that support ranged consistency, movement, and recovery after a bad rotation. Avoid building only for maximum hit numbers if the build cannot leave after missing the opening. In an extraction game, range is valuable because it protects decisions, not because every shot becomes a duel."
+      },
+      {
+        heading: "How To Play Around Teams",
+        body:
+          "In trio play, Blackarrow should help the group avoid walking into bad space. Scout ahead, mark danger through positioning, and pressure enemies who expose themselves while fighting your frontline. Do not split so far away that your team cannot help if another group collapses. Blackarrow becomes much weaker when the team treats it as a disconnected solo player instead of a route-control role."
+      },
+      {
+        heading: "Upgrade Priorities",
+        body:
+          "Blackarrow should upgrade around safe information first. A stronger bow matters, but movement, route safety, and survival after being discovered often matter more in solo play. If your deaths happen in tight rooms, do not solve that with more damage; solve it by choosing better routes or adding tools that help you leave. The best Blackarrow gear is gear that protects the decision advantage range gives you."
+      }
+    ],
     tables: [
       {
         title: "Blackarrow Weapon and Build Fit",
@@ -275,6 +356,33 @@ export const classPages: EntityPage[] = [
       "Solo Shadowstrix can be powerful in the hands of a player who knows routes and avoids fair fights. It becomes risky if you use mobility to enter fights without a second plan.",
     teamValue:
       "In teams, Shadowstrix can threaten backline targets or punish enemies who split away from support. The team must understand when the assassin is creating pressure and when to disengage.",
+    sections: [
+      {
+        heading: "Who Should Play Shadowstrix",
+        body:
+          "Shadowstrix is for players who want PvP agency and can accept high punishment for bad timing. It answers a very specific search intent: players want to know whether the assassin class can carry fights. The honest answer is that it can create pressure when it chooses isolated targets, but it can also throw away a run when mobility is used as an excuse to enter every fight."
+      },
+      {
+        heading: "Engage and Disengage Rules",
+        body:
+          "Before engaging, identify the target, the escape route, and the reason the fight is worth starting. If one of those is missing, you are gambling with the kit. Shadowstrix should open when the target is isolated, distracted, or unable to reset cleanly. After burst pressure, reassess immediately. If the fight turns into a long brawl, you are probably giving up the class advantage."
+      },
+      {
+        heading: "Skill, Weapon, and Gear Direction",
+        body:
+          "Dual Blades and Dagger-style recommendations should be treated as role directions until exact values stabilize. Look for talents and affixes that support burst windows, mobility, and recovery after a failed dive. Do not spend rare resources only to copy a PvP fantasy if you have not learned route safety. A Shadowstrix build that cannot leave a bad fight is not a high-skill build; it is a fragile one."
+      },
+      {
+        heading: "PvE, PvP, and Team Use",
+        body:
+          "In PvE, Shadowstrix should avoid turning every monster pull into a full commitment. In PvP, it should attack the enemy plan rather than the nearest body. In teams, coordinate with frontline pressure so the target has fewer clean answers. If your team is extracting, do not chase one more pick unless it protects the exit. Extraction value beats highlight plays."
+      },
+      {
+        heading: "Upgrade Priorities",
+        body:
+          "Shadowstrix upgrades should support clean engage, fast pressure, and recovery after the burst window. Do not invest rare resources until you know the routes where you can isolate targets without losing your exit. If you keep dying after the first engage, the problem is usually timing or escape planning, not a missing damage roll. Treat every upgrade as a way to make your chosen fight cleaner, not as permission to start worse fights."
+      }
+    ],
     tables: [
       {
         title: "Shadowstrix Weapon and Build Fit",
@@ -355,6 +463,33 @@ export const classPages: EntityPage[] = [
       "Seer can be used solo, but its clearest value is not raw solo pressure. Solo Seer players should choose safer routes and avoid judging the class only by damage.",
     teamValue:
       "Seer has strong team value because sustain and utility become more meaningful when coordinated players can turn them into boss progress, reset windows, or controlled PvP pressure.",
+    sections: [
+      {
+        heading: "Who Should Play Seer",
+        body:
+          "Seer is for players who enjoy making a team harder to kill. Treat it as a support identity first: not as a raw solo damage race, but as a role that stabilizes coordinated fights. Pick Seer if you are willing to watch positioning, cooldown timing, and teammate risk instead of chasing the highest personal damage number."
+      },
+      {
+        heading: "Support Timing",
+        body:
+          "Support value comes from timing. If you spend recovery tools before the enemy commits, the team may have nothing left when the real pressure arrives. If you hold tools too long, a teammate may drop before the fight can be reset. The practical rule is to support the moment that changes the fight: the enemy dive, the boss pressure spike, the extraction crossing, or the team reset."
+      },
+      {
+        heading: "Solo Limits and Safe Routes",
+        body:
+          "Solo Seer should be played conservatively. Choose routes where survival and recovery matter more than fast kills, and avoid judging the class only by clear speed. If you want solo pressure above all else, Blackarrow, Sorcerer, or Shadowstrix may fit the search intent better. Seer solo play is about leaving safely and learning fight timing, not proving that support can out-damage every class."
+      },
+      {
+        heading: "Team Build Direction",
+        body:
+          "In trios, Seer pairs naturally with a frontline class and a ranged pressure class. The frontline creates contact, the ranged player converts openings, and Seer keeps the team stable when pressure spikes. Talents, weapons, and affixes should support uptime, survivability, and utility windows until exact launch values can be verified. If the team splits constantly, Seer loses much of its value."
+      },
+      {
+        heading: "Upgrade Priorities",
+        body:
+          "Seer upgrades should be judged by whether they improve team survival, recovery timing, and extraction stability. A personal damage increase may feel good, but it is not always the upgrade that wins the run. Prioritize gear and affixes that help you survive pressure, keep support windows available, and stay close enough to affect the fight. If your team cannot coordinate around support tools, fix communication before spending rare resources."
+      }
+    ],
     tables: [
       {
         title: "Seer Weapon and Build Fit",
@@ -421,14 +556,14 @@ export const classPages: EntityPage[] = [
     role: "Heavy defensive fighter",
     difficulty: "Intermediate",
     summary:
-      "Withered Knight is tracked as a newly surfaced class with strong SERP demand around solo builds, affixes, talents, and combos.",
+      "Withered Knight is tracked as a newly surfaced class with clear planning needs around solo builds, affixes, talents, and combos.",
     quickAnswer:
-      "Use Withered Knight if you want a heavy defensive fighter direction and are ready to learn commitment timing. SERP results show strong demand for solo and build guides, but exact skill values should wait for stable launch data.",
+      "Use Withered Knight if you want a heavy defensive fighter direction and are ready to learn commitment timing. Treat solo and build recommendations as planning guidance until exact skill values have stable launch data.",
     wordTarget: "1200-1800 words",
     updatedAt: "2026-06-23",
     editorialOwner: "Mistfall Hunter Wiki",
     sourceNote:
-      "This page is based on public SERP evidence for the Withered Knight class trailer and guide demand. Exact skill values, combo timings, and affix numbers should be added only after stable in-game evidence exists.",
+      "This page uses public class visibility and source-tracked content planning. Exact skill values, combo timings, and affix numbers should be added only after stable in-game evidence exists.",
     intentLinks: [
       {
         intent: "solo",
@@ -452,7 +587,7 @@ export const classPages: EntityPage[] = [
     playstyle:
       "Withered Knight should be approached as a commitment class until more stable data is available. Heavy defensive fighters usually reward planned engages, route discipline, and careful reset decisions more than constant chasing.",
     soloValue:
-      "SERP demand around Withered Knight solo builds is high, but final solo ranking depends on launch-version balance. Treat it as a promising solo candidate only if you can manage fight commitment and extraction timing.",
+      "Withered Knight has a promising solo direction, but final solo ranking depends on launch-version balance. Treat it as a solo candidate only if you can manage fight commitment and extraction timing.",
     teamValue:
       "In teams, Withered Knight can be evaluated as a second frontline or pressure anchor. It should not replace route planning, support timing, or exit discipline.",
     tables: [
@@ -504,7 +639,7 @@ export const classPages: EntityPage[] = [
       {
         question: "Is Withered Knight confirmed enough to add to the wiki?",
         answer:
-          "Yes. SERP results include a PlayStation class trailer and multiple guide/build results. Exact numbers still need stable in-game evidence."
+          "Yes. Public class visibility is strong enough to track it as a wiki page. Exact numbers still need stable in-game evidence."
       },
       {
         question: "Is Withered Knight the best solo class?",

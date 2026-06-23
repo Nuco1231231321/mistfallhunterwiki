@@ -167,6 +167,7 @@ export type EntityPage = EditorialMeta & {
   avoidWhen?: string[];
   routePlan?: string;
   rewardNotes?: string;
+  sections?: PageSection[];
 };
 
 export type BuildPage = EditorialMeta & {

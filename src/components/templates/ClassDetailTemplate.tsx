@@ -69,7 +69,8 @@ export function ClassDetailTemplate({page}: ClassDetailTemplateProps) {
               ...(page.teamValue ? [{heading: "Team Value", body: page.teamValue}] : []),
               ...(page.combatRole ? [{heading: "Combat Role", body: page.combatRole}] : []),
               ...(page.routePlan ? [{heading: "Route Plan", body: page.routePlan}] : []),
-              ...(page.rewardNotes ? [{heading: "Rewards and Uses", body: page.rewardNotes}] : [])
+              ...(page.rewardNotes ? [{heading: "Rewards and Uses", body: page.rewardNotes}] : []),
+              ...(page.sections ?? [])
             ]}
           />
           <InfoList title={t("recommendedWeapons")} items={page.recommendedWeapons ?? []} />

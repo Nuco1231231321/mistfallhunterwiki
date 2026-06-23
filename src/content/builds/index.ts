@@ -323,7 +323,7 @@ export const buildPages: BuildPage[] = [
     wordTarget: "1400-2000 words",
     editorialOwner: "Mistfall Hunter Wiki",
     sourceNote:
-      "This build is based on SERP demand and public Withered Knight trailer visibility. Exact skills, combos, and affix values should be updated only after stable launch-version evidence exists.",
+      "This build uses public Withered Knight visibility and source-tracked planning. Exact skills, combos, and affix values should be updated only after stable launch-version evidence exists.",
     intentLinks: [
       {
         intent: "loadout",
@@ -409,7 +409,7 @@ export const buildPages: BuildPage[] = [
     gearPriority: ["Cheap test kits", "Survival gear", "Affix-supported upgrades"],
     affixPriority: ["Mitigation", "Stamina support", "Class-role consistency"],
     rotation: ["Scout route", "Take only route-relevant fights", "Commit during a real opening", "Reset after value", "Extract when objective is complete"],
-    strengths: ["Strong SERP demand", "Promising heavy solo identity", "Useful affix-planning candidate"],
+    strengths: ["Clear heavy-fighter interest", "Promising heavy solo identity", "Useful affix-planning candidate"],
     weaknesses: ["Exact class numbers are not stable", "Commitment mistakes can be expensive", "Needs route knowledge"],
     counterplay: ["Avoid overcommitting into unknown rotations", "Do not chase targets that pull you away from extraction"],
     alternatives: ["Mercenary Beginner Build", "Blackarrow Solo Build"],

@@ -142,7 +142,7 @@ export const guidePages: Record<string, GuidePage> = {
       {
         heading: "Looting, Hazards, Mist, and Extraction",
         body:
-          "SERP results for beginner videos repeatedly surface looting, hazards, portals, Mist pressure, and extracting as core beginner topics. The practical rule is that loot becomes progress only after extraction. If a hazard, Mist timer, or another player makes your exit worse, stop treating the run as a farming run and start treating it as an extraction run."
+          "Looting, hazards, portals, Mist pressure, and extraction timing are the beginner topics that matter fastest once a run starts. The practical rule is that loot becomes progress only after extraction. If a hazard, Mist timer, or another player makes your exit worse, stop treating the run as a farming run and start treating it as an extraction run."
       },
       {
         heading: "Extraction Basics",

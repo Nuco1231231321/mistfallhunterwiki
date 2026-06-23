@@ -61,7 +61,7 @@ export function IntentLinkPanel({links}: {links?: IntentLink[]}) {
           <h2 className="mt-2 text-2xl font-black">Pick the question you came with</h2>
         </div>
         <p className="max-w-md text-sm leading-6 text-graphite">
-          SERP research shows players usually want a direct answer first: class choice, build choice, extraction rules, affixes, combat, or farming.
+          Start with the decision that matters most right now: class choice, build choice, extraction rules, affixes, combat, or farming.
         </p>
       </div>
       <div className="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-3">

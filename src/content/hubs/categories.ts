@@ -52,7 +52,7 @@ export const categoryHubs: Record<string, HubPage> = {
           intent: "new class",
           label: "Where does Withered Knight fit?",
           href: "/classes/withered-knight",
-          description: "SERP results show strong demand for Withered Knight solo, affix, talent, and combo guides."
+          description: "Use this page for Withered Knight solo, affix, talent, and combo planning without assuming final launch numbers."
         }
       ],
       tables: [
@@ -79,7 +79,7 @@ export const categoryHubs: Record<string, HubPage> = {
             ["Support a trio", "Seer", "Sustain and utility are more valuable when teammates can convert them."],
             ["Control fights at range", "Sorcerer", "Ranged pressure rewards players who manage spacing."],
             ["Force PvP picks", "Shadowstrix", "Burst and mobility threaten isolated targets."],
-            ["Test the new heavy fighter", "Withered Knight", "Current SERP demand is high, but exact skill and affix values need stable launch data."]
+            ["Test the new heavy fighter", "Withered Knight", "Use it as a heavy-fighter planning page until exact skill and affix values have stable launch data."]
           ]
         }
       ],
