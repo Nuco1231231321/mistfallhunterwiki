@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+.next-dev.log
+.env*
+!.env.example
+next-env.d.ts
+output-*.png
