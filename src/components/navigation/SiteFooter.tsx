@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {Link} from "@/i18n/navigation";
 import {mainNavigation} from "@/content/navigation";
 
@@ -8,7 +9,7 @@ export function SiteFooter() {
         <div className="grid gap-8 md:grid-cols-[1.2fr_2fr]">
           <div>
             <div className="flex items-center gap-2 font-bold">
-              <span className="h-5 w-5 bg-xbox-green" aria-hidden="true" />
+              <Image src="/logo-mark.svg" alt="" width={28} height={28} className="h-7 w-7 shrink-0" aria-hidden="true" />
               Mistfall Hunter Wiki
             </div>
             <p className="mt-3 max-w-md text-sm leading-6 text-graphite">

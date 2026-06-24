@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {useTranslations} from "next-intl";
 import {Link} from "@/i18n/navigation";
 import {mainNavigation} from "@/content/navigation";
@@ -9,9 +10,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-pure-white/10 bg-ink-black/92 text-pure-white backdrop-blur">
       <div className="site-shell flex min-h-14 items-center justify-between gap-3">
         <Link href="/" className="flex min-h-11 items-center gap-3 font-black text-pure-white">
-          <span className="grid h-7 w-7 place-items-center bg-xbox-green text-[11px] text-pure-white" aria-hidden="true">
-            MH
-          </span>
+          <Image src="/logo-mark.svg" alt="" width={32} height={32} className="h-8 w-8 shrink-0" aria-hidden="true" />
           <span className="text-sm tracking-normal sm:text-base">{t("name")}</span>
         </Link>
         <nav aria-label="Primary" className="hidden lg:block">

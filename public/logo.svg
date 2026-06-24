@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-labelledby="title desc">
+  <title id="title">Mistfall Hunter Wiki logo</title>
+  <desc id="desc">Mistfall Hunter Wiki wordmark with a dark square hunter mark and green tactical accent.</desc>
+  <rect width="420" height="96" fill="none"/>
+  <g>
+    <rect x="0" y="8" width="80" height="80" fill="#000000"/>
+    <path d="M10 18h60v60H10z" fill="#071107"/>
+    <path d="M10 18h60v60H10z" fill="none" stroke="#107c10" stroke-width="5"/>
+    <path d="M24 67V29l16 23 16-23v38H46V49l-6 10-6-10v18H24z" fill="#ffffff"/>
+    <path d="M40 13l4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10z" fill="#ffd800"/>
+    <path d="M18 73h44" stroke="#9bf00b" stroke-width="4" stroke-linecap="square"/>
+    <path d="M59 23l-9 9M55 23h4v4" stroke="#9bf00b" stroke-width="4" stroke-linecap="square"/>
+  </g>
+  <g fill="#ffffff">
+    <text x="104" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="0">Mistfall Hunter</text>
+    <text x="104" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="2">WIKI</text>
+  </g>
+  <path d="M104 79h246" stroke="#107c10" stroke-width="4" stroke-linecap="square"/>
+  <path d="M366 24h36v36h-36z" fill="#107c10"/>
+  <path d="M376 34h16v4h-16zM376 44h16v4h-16zM376 54h10v4h-10z" fill="#ffffff"/>
+</svg>

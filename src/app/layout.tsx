@@ -12,6 +12,14 @@ const GA_MEASUREMENT_ID = "G-8RDBV6VKSK";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mistfallhunterwiki.online"),
+  icons: {
+    icon: [
+      {url: "/icon.svg", type: "image/svg+xml"},
+      {url: "/favicon.ico", sizes: "any"}
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/apple-touch-icon.png"
+  },
   verification: {
     google: "eTT2-Nj3esN8UZEHQuJSMv-dTmEJDR17s3tNd_9JCNU"
   }
