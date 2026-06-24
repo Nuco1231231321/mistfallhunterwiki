@@ -1,14 +1,20 @@
 import {NextIntlClientProvider} from "next-intl";
 import {getMessages} from "next-intl/server";
 import type {Metadata} from "next";
+import Script from "next/script";
 import {SiteFooter} from "@/components/navigation/SiteFooter";
 import {SiteHeader} from "@/components/navigation/SiteHeader";
 import {JsonLd} from "@/components/seo/JsonLd";
 import {websiteSchema} from "@/lib/schema";
 import "./globals.css";
 
+const GA_MEASUREMENT_ID = "G-8RDBV6VKSK";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mistfallhunterwiki.online")
+  metadataBase: new URL("https://mistfallhunterwiki.online"),
+  verification: {
+    google: "eTT2-Nj3esN8UZEHQuJSMv-dTmEJDR17s3tNd_9JCNU"
+  }
 };
 
 export default async function RootLayout({
@@ -30,6 +36,18 @@ export default async function RootLayout({
           <SiteFooter />
           <JsonLd data={websiteSchema()} />
         </NextIntlClientProvider>
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){window.dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${GA_MEASUREMENT_ID}');
+          `}
+        </Script>
       </body>
     </html>
   );
