@@ -9,6 +9,7 @@ const rootDir = dirname(fileURLToPath(import.meta.url));
 const nextConfig: NextConfig = {
   outputFileTracingRoot: rootDir,
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
