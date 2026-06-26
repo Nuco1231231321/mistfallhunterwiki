@@ -2,7 +2,7 @@ import {CategoryHubTemplate} from "@/components/templates/CategoryHubTemplate";
 import {JsonLd} from "@/components/seo/JsonLd";
 import {getAllClassPages, getCategoryHub} from "@/lib/content";
 import {buildMetadata} from "@/lib/seo";
-import {breadcrumbSchema} from "@/lib/schema";
+import {breadcrumbSchema, itemListSchema} from "@/lib/schema";
 
 const page = getCategoryHub("classes");
 
@@ -23,6 +23,15 @@ export default function ClassesPage() {
     <>
       <CategoryHubTemplate page={page} childrenList={childrenList} />
       <JsonLd data={breadcrumbSchema([{labelKey: "Home", href: "/"}, {labelKey: "Classes", href: "/classes"}])} />
+      <JsonLd data={itemListSchema(
+        "Mistfall Hunter Classes - Complete Class List",
+        "All playable classes in Mistfall Hunter compared by role, difficulty, solo value, team value, and recommended weapons.",
+        getAllClassPages().map((item, i) => ({
+          name: `${item.name} - ${item.role}`,
+          url: `https://mistfallhunterwiki.online/classes/${item.slug}`,
+          position: i + 1
+        }))
+      )} />
     </>
   );
 }

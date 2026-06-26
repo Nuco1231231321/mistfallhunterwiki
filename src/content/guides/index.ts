@@ -173,11 +173,11 @@ export const guidePages: Record<string, GuidePage> = {
     ],
     faqs: siteFaqs,
     seo: {
-      title: "Mistfall Hunter Beginner Guide - How to Play, Classes and Extraction Tips",
+      title: "Mistfall Hunter Beginner Guide — How to Play, Best Starting Class & Extraction Tips (2026)",
       description:
-        "Start Mistfall Hunter with beginner tips for classes, extraction, solo routes, weapons, early builds, common mistakes, and risk management.",
+        "The definitive beginner guide: learn the extraction loop, pick the safest starting class (Mercenary), manage gear risk, master combat basics, and extract consistently. Step-by-step first-hour plan with specific affix and gear advice.",
       canonicalPath: "/beginner-guide",
-      keywords: ["Mistfall Hunter beginner guide", "Mistfall Hunter how to play", "Mistfall Hunter tips"]
+      keywords: ["Mistfall Hunter beginner guide", "Mistfall Hunter how to play", "Mistfall Hunter tips", "Mistfall Hunter extraction guide", "Mistfall Hunter new player guide"]
     }
   },
   "classes-tier-list": {
@@ -482,11 +482,11 @@ export const guidePages: Record<string, GuidePage> = {
       }
     ],
     seo: {
-      title: "Mistfall Hunter Tier List - Best Classes for Solo, PvE and PvP",
+      title: "Mistfall Hunter Tier List (June 2026) — Best Classes for Solo, PvE, PvP & Teams",
       description:
-        "Compare Mistfall Hunter classes in a patch-aware tier list for beginner play, solo routes, PvE, PvP, and team compositions.",
+        "The definitive Mistfall Hunter class tier list based on June 2026 Open Beta data. S-tier to C-tier rankings with separate ratings for beginner, solo, team, and PvP. Sorcerer #1 overall, Shadowstrix #1 PvP, Blackarrow #1 solo.",
       canonicalPath: "/classes/tier-list",
-      keywords: ["Mistfall Hunter tier list", "Mistfall Hunter best class", "Mistfall Hunter best solo class"]
+      keywords: ["Mistfall Hunter tier list", "Mistfall Hunter best class", "Mistfall Hunter best solo class", "Mistfall Hunter best PvP class", "Mistfall Hunter class rankings"]
     }
   },
   "launch-tracking": {
@@ -520,6 +520,421 @@ export const guidePages: Record<string, GuidePage> = {
         "Track Mistfall Hunter launch-window updates, patch-sensitive guide changes, class balance, build updates, map routes, and resource notes.",
       canonicalPath: "/news/launch-tracking",
       keywords: ["Mistfall Hunter launch", "Mistfall Hunter updates", "Mistfall Hunter patch notes"]
+    }
+  },
+  "tracing-the-trail": {
+    slug: "news/tracing-the-trail",
+    locale: "en",
+    title: "How to Complete Tracing the Trail in Mistfall Hunter — Full Quest Guide",
+    summary:
+      "Step-by-step walkthrough for the Tracing the Trail quest in Mistfall Hunter: Pip's Hallowgrove investigation, designated location, objective markers, and completion rewards.",
+    quickAnswer:
+      "Tracing the Trail is an early-game quest given by Pip in Hallowgrove. Go to the designated investigation spot on your map (blue waypoint), interact with the clues, defeat any corrupted enemies guarding the area, and return to Pip. Bring a beginner-friendly build and extract after completing the objective.",
+    wordTarget: "1500-2200 words",
+    updatedAt: "2026-06-26",
+    editorialOwner: "Mistfall Hunter Wiki",
+    sourceNote:
+      "This quest guide uses community walkthrough data from June 2026 Open Beta, nerdschalk.com quest documentation, and official quest structure information.",
+    firstScreenAnswer:
+      "Talk to Pip in Hallowgrove → check your map for the blue objective marker → navigate to the designated investigation location → interact with clues and defeat corrupted enemies → return to Pip → extract to complete the quest.",
+    heroImage: mediaRecords.hallowgroveEnvironment,
+    intentLinks: [
+      {
+        intent: "start",
+        label: "Where does the quest start?",
+        href: "#quest-start",
+        description: "Find Pip and accept Tracing the Trail in Hallowgrove."
+      },
+      {
+        intent: "location",
+        label: "Where is the designated location?",
+        href: "#finding-the-designated-location",
+        description: "Use the blue waypoint marker and map to reach the objective."
+      },
+      {
+        intent: "enemies",
+        label: "What enemies should I expect?",
+        href: "#enemies-and-combat",
+        description: "Corrupted enemies guard the investigation area — prepare accordingly."
+      },
+      {
+        intent: "build",
+        label: "What build should I bring?",
+        href: "/builds/mercenary-beginner-build",
+        description: "Use a beginner-friendly build — this is an early quest, not a boss fight."
+      }
+    ],
+    sections: [
+      {
+        heading: "Quest Start",
+        body:
+          "Tracing the Trail begins when you speak to Pip in Hallowgrove. Pip is an NPC quest-giver who asks you to investigate a designated location on the map. This quest serves as an introduction to how objective-based quests work in Mistfall Hunter — you accept the quest, deploy into Hallowgrove, complete the objective, and extract to turn it in."
+      },
+      {
+        heading: "Finding the Designated Location",
+        body:
+          "After accepting the quest, open your map (default key: M). A blue waypoint marker will appear indicating the investigation location. The designated spot is typically in a forest clearing with ruined structures. Navigate carefully — Hallowgrove is a beginner map but other players may be farming or questing in the same area. Move along forest edges rather than open roads to stay less visible."
+      },
+      {
+        heading: "Enemies and Combat",
+        body:
+          "The investigation area is guarded by corrupted enemies (PvE). These are standard early-game monsters — not bosses. Expect 3-5 corrupted enemies around the objective. Use a beginner-friendly class like Mercenary (Sword and Shield) or Blackarrow (Longbow for ranged safety). Clear the enemies before interacting with the investigation clues, as interacting locks you in a short animation that leaves you vulnerable.",
+        bullets: [
+          "Clear enemies FIRST, then interact with objective.",
+          "Watch for other players — quest zones attract PvP opportunists.",
+          "Bring at least 3 healing potions (Spring Horn, R key).",
+          "If another team arrives, reposition or extract — the quest isn't worth a lost kit."
+        ]
+      },
+      {
+        heading: "Completing the Investigation",
+        body:
+          "Once the area is clear, interact with the glowing investigation spots. These are usually ruined artifacts, disturbed earth, or corrupted remains. Interact with each clue until the quest objective updates. The interaction takes a few seconds per clue — stay alert for approaching players during this vulnerable window."
+      },
+      {
+        heading: "Returning to Pip",
+        body:
+          "After investigating all clues, your quest log updates to 'Return to Pip.' You must EXTRACT from Hallowgrove to complete the quest — the quest does not auto-complete in the field. Find a Return Chime or fixed extraction point and leave the map. Once back at camp, speak to Pip to turn in the quest and receive your reward."
+      },
+      {
+        heading: "Recommended Build for Tracing the Trail",
+        body:
+          "This is an early quest, not a boss fight. Use a cheap, forgiving build. The Mercenary Beginner Build (Sword and Shield with Bulwark affix) is ideal because it lets you survive mistakes while learning the investigation mechanics. Blackarrow Solo Build is a good alternative if you prefer ranged scouting to avoid PvP near the objective."
+      },
+      {
+        heading: "Common Mistakes to Avoid",
+        body:
+          "The most common mistake is interacting with clues before clearing enemies. You'll take free damage during the animation and may die. Second: staying after the quest objective is complete — extract immediately. Third: bringing expensive gear — this is a learning quest, not a high-stakes run.",
+        bullets: [
+          "Clear enemies before interacting with investigation spots.",
+          "Extract immediately after quest objective updates to 'Return to Pip.'",
+          "Use cheap gear — this is an early quest.",
+          "Avoid PvP near the objective unless forced to defend."
+        ]
+      }
+    ],
+    checklists: [
+      {
+        title: "Tracing the Trail Quest Checklist",
+        items: [
+          "Accept the quest from Pip in Hallowgrove camp.",
+          "Deploy into Hallowgrove with a beginner-friendly build.",
+          "Open map and locate the blue waypoint marker.",
+          "Navigate along forest edges to avoid unnecessary PvP.",
+          "Clear corrupted enemies around the investigation area.",
+          "Interact with all investigation clues.",
+          "Extract from Hallowgrove (find Return Chime or fixed exit).",
+          "Return to Pip at camp to complete the quest."
+        ]
+      }
+    ],
+    tables: [
+      {
+        title: "Tracing the Trail — Quick Reference",
+        columns: ["Step", "Action", "Location", "Watch For"],
+        rows: [
+          ["1", "Talk to Pip", "Hallowgrove camp", "Accept the quest before deploying."],
+          ["2", "Deploy to Hallowgrove", "Map selection", "Choose a beginner-friendly build."],
+          ["3", "Navigate to blue waypoint", "Hallowgrove map", "Other players may be farming nearby."],
+          ["4", "Clear corrupted enemies", "Investigation area", "3-5 enemies — clear before interacting."],
+          ["5", "Interact with clues", "Investigation area", "Stay alert during interaction animation."],
+          ["6", "Extract from map", "Extraction point", "Find Return Chime or fixed exit."],
+          ["7", "Return to Pip", "Camp", "Quest completes on turn-in."]
+        ]
+      }
+    ],
+    commonMistakes: [
+      "Interacting with clues before clearing enemies — you take damage during the animation.",
+      "Staying to farm after quest objective is complete — extract and turn in.",
+      "Bringing expensive gear to a learning quest.",
+      "Fighting other players over the quest zone — the quest isn't worth a lost kit."
+    ],
+    relatedLinks: [
+      {label: "Beginner Guide", href: "/beginner-guide"},
+      {label: "Mercenary Beginner Build", href: "/builds/mercenary-beginner-build"},
+      {label: "Hallowgrove Map", href: "/maps/hallowgrove"},
+      {label: "Extraction Basics", href: "/beginner-guide#extraction-basics"}
+    ],
+    faqs: [
+      {
+        question: "Where is the designated location in Hallowgrove?",
+        answer:
+          "After accepting the quest from Pip, open your map. A blue waypoint marker shows the exact location. It's typically in a forest clearing with ruined structures — follow the marker, not memory."
+      },
+      {
+        question: "Can I complete Tracing the Trail solo?",
+        answer:
+          "Yes — Tracing the Trail is designed as an early solo-friendly quest. Use a beginner build (Mercenary recommended) and the corrupted enemies are manageable alone."
+      },
+      {
+        question: "What happens if I die during the quest?",
+        answer:
+          "If you die, you lose the gear you brought into the run. The quest progress resets — you'll need to accept it again from Pip and re-deploy. This is why cheap gear is recommended."
+      }
+    ],
+    seo: {
+      title: "How to Complete Tracing the Trail in Mistfall Hunter — Step-by-Step Quest Guide (2026)",
+      description:
+        "Complete walkthrough for the Tracing the Trail quest in Mistfall Hunter: find Pip, locate the Hallowgrove designated investigation spot, clear corrupted enemies, interact with clues, extract, and turn in. Step-by-step with map tips and build recommendations.",
+      canonicalPath: "/news/tracing-the-trail",
+      keywords: ["Mistfall Hunter Tracing the Trail", "Mistfall Hunter quest guide", "Mistfall Hunter Hallowgrove investigation", "Mistfall Hunter Pip quest", "Mistfall Hunter designated location"]
+    }
+  },
+  "the-way-out": {
+    slug: "news/the-way-out",
+    locale: "en",
+    title: "How to Complete The Way Out in Mistfall Hunter — Return Chime Quest Guide",
+    summary:
+      "Step-by-step walkthrough for The Way Out quest: find the Return Chime location, activate the Soul Tree, summon and defeat the Returner Woodling, and extract safely.",
+    quickAnswer:
+      "The Way Out teaches the core extraction mechanic. Locate a Return Chime (blue icon on mini-map after a few minutes), interact with the Soul Tree to summon the Returner Woodling mini-boss, defeat it within ~1 minute to obtain the Soul of Return, then ring the bell and defend for ~30 seconds to extract.",
+    wordTarget: "1500-2200 words",
+    updatedAt: "2026-06-26",
+    editorialOwner: "Mistfall Hunter Wiki",
+    sourceNote:
+      "This quest guide uses community walkthrough data from June 2026 Open Beta, nerdschalk.com quest documentation, and official extraction mechanics.",
+    firstScreenAnswer:
+      "Wait for Return Chime icon on mini-map → go to the marked location → interact with Soul Tree → defeat Returner Woodling within 1 minute → collect Soul of Return → ring the bell → defend for 30 seconds → extract successfully.",
+    heroImage: mediaRecords.hallowgroveEnvironment,
+    intentLinks: [
+      {
+        intent: "chime",
+        label: "Where is the Return Chime?",
+        href: "#finding-the-return-chime",
+        description: "The blue chime icon appears on your mini-map after a few minutes in the match."
+      },
+      {
+        intent: "boss",
+        label: "How do I defeat the Returner Woodling?",
+        href: "/bosses/returner-woodling",
+        description: "Full guide for the extraction-linked mini-boss."
+      },
+      {
+        intent: "defend",
+        label: "How do I survive the extraction channel?",
+        href: "#defending-the-extraction",
+        description: "The 30-second bell defense is the most dangerous part."
+      }
+    ],
+    sections: [
+      {
+        heading: "Finding the Return Chime",
+        body:
+          "After a few minutes in any map, a blue Return Chime icon appears on your mini-map at a random location. This is your extraction opportunity. The chime location is the same for all players in the match, making it a potential PvP hotspot. Approach cautiously — scout the area before committing to the extraction sequence."
+      },
+      {
+        heading: "Activating the Soul Tree",
+        body:
+          "At the Return Chime location, you'll find a Soul Tree. Interact with it to begin the extraction sequence. This summons the Returner Woodling mini-boss. You have approximately one minute to defeat it. The fight is not extremely difficult, but you are vulnerable to other players during this window."
+      },
+      {
+        heading: "Defeating the Returner Woodling",
+        body:
+          "The Returner Woodling is a mini-boss with telegraphed attacks. Use a build with recovery options. Block or dodge its telegraphed swings, then punish during its recovery animation. Mercenary with Sword and Shield is safest. After defeating it, you receive the Soul of Return — your extraction ticket.",
+        bullets: [
+          "Watch for telegraphed attacks — the Woodling's animations are slow but punishing.",
+          "Block or dodge, then punish during recovery windows.",
+          "Do NOT fight other players during this phase — focus the Woodling.",
+          "If a team arrives, disengage — you can find another Return Chime later."
+        ]
+      },
+      {
+        heading: "Defending the Extraction",
+        body:
+          "After defeating the Woodling, ring the bell to begin the extraction channel. You must defend the area for approximately 30 seconds while the portal opens. This is the most dangerous part — other players can hear the bell and may rush to contest. Stay near cover, use defensive abilities, and do not chase enemies away from the extraction zone."
+      },
+      {
+        heading: "Recommended Build for The Way Out",
+        body:
+          "This quest teaches extraction — use a survivable build. Mercenary (Sword and Shield with Bulwark) is ideal for the Woodling fight and the 30-second defense. Blackarrow can work if you prefer scouting the chime area before committing. Do NOT attempt this with a fragile build on your first try."
+      },
+      {
+        heading: "Common Mistakes",
+        body:
+          "The #1 mistake is engaging other players during the Woodling fight — you have limited time to kill the boss and every second matters. #2: leaving the extraction zone during the 30-second channel — the portal closes if you step out. #3: staying to fight after the portal opens — leave immediately.",
+        bullets: [
+          "Focus the Woodling — do not chase PvP during the 1-minute timer.",
+          "Stay in the extraction zone during the 30-second channel.",
+          "Extract immediately when the portal opens — do not stay for loot.",
+          "Use a forgiving build with recovery options."
+        ]
+      }
+    ],
+    checklists: [
+      {
+        title: "The Way Out Quest Checklist",
+        items: [
+          "Deploy with a survivable build (Mercenary recommended).",
+          "Wait for the blue Return Chime icon on your mini-map.",
+          "Scout the chime area before approaching.",
+          "Interact with the Soul Tree to summon the Returner Woodling.",
+          "Defeat the Returner Woodling within the time limit.",
+          "Collect the Soul of Return.",
+          "Ring the bell and defend for 30 seconds.",
+          "Enter the extraction portal as soon as it opens."
+        ]
+      }
+    ],
+    tables: [
+      {
+        title: "The Way Out — Extraction Sequence",
+        columns: ["Phase", "Action", "Duration", "Danger Level", "Key Threat"],
+        rows: [
+          ["1. Locate", "Find Return Chime on mini-map", "As needed", "Medium", "Other players also heading to chime"],
+          ["2. Approach", "Scout area, clear nearby enemies", "1-2 minutes", "Medium", "Ambushes near chime location"],
+          ["3. Summon", "Interact with Soul Tree", "~5 seconds", "Low", "Vulnerable during interaction"],
+          ["4. Fight", "Defeat Returner Woodling", "~60 seconds", "High", "Other players attracted by the fight"],
+          ["5. Ring", "Ring bell to start extraction", "~3 seconds", "Medium", "Bell sound attracts players"],
+          ["6. Defend", "Defend extraction zone", "~30 seconds", "Very High", "Players rushing to contest extraction"],
+          ["7. Extract", "Enter portal", "Instant", "None", "Exit successfully"]
+        ]
+      }
+    ],
+    commonMistakes: [
+      "Engaging PvP during the Woodling fight — you have limited time.",
+      "Leaving the extraction zone during the 30-second channel.",
+      "Staying to loot after the portal opens.",
+      "Attempting with a fragile build on the first try."
+    ],
+    relatedLinks: [
+      {label: "Returner Woodling Boss Guide", href: "/bosses/returner-woodling"},
+      {label: "Beginner Guide", href: "/beginner-guide"},
+      {label: "Mercenary Beginner Build", href: "/builds/mercenary-beginner-build"},
+      {label: "Extraction Basics", href: "/beginner-guide#extraction-basics"}
+    ],
+    faqs: [
+      {
+        question: "How long does it take for the Return Chime to appear?",
+        answer:
+          "The Return Chime icon typically appears on your mini-map after 3-5 minutes in the match. The exact timing varies — keep an eye on your map."
+      },
+      {
+        question: "Can other players steal my Soul of Return?",
+        answer:
+          "No — the Soul of Return is bound to you once you defeat the Returner Woodling. However, other players can kill you during the bell-ringing 30-second defense and prevent your extraction."
+      },
+      {
+        question: "What happens if I fail to defeat the Woodling in time?",
+        answer:
+          "The Soul Tree resets and the Return Chime disappears. You'll need to find another Return Chime location on the map. There are typically 2-3 chimes per match."
+      }
+    ],
+    seo: {
+      title: "How to Complete The Way Out in Mistfall Hunter — Return Chime & Extraction Guide (2026)",
+      description:
+        "Complete walkthrough for The Way Out quest: find Return Chime location, activate Soul Tree, defeat Returner Woodling, obtain Soul of Return, ring the bell, defend for 30 seconds, and extract. Step-by-step with timing and build tips.",
+      canonicalPath: "/news/the-way-out",
+      keywords: ["Mistfall Hunter The Way Out", "Mistfall Hunter Return Chime", "Mistfall Hunter extraction quest", "Mistfall Hunter Soul of Return", "Mistfall Hunter how to extract"]
+    }
+  },
+  "digging-deeper": {
+    slug: "news/digging-deeper",
+    locale: "en",
+    title: "How to Complete Digging Deeper in Mistfall Hunter — Hallowgrove Designated Location Guide",
+    summary:
+      "Step-by-step walkthrough for the Digging Deeper quest: investigate the Hallowgrove designated location, find buried clues, deal with tougher corrupted enemies, and extract safely.",
+    quickAnswer:
+      "Digging Deeper is a follow-up investigation quest in Hallowgrove. After accepting from Pip, navigate to a new designated location (different from Tracing the Trail), defeat stronger corrupted enemies, dig up buried clues, and extract. Bring a mid-tier build — the enemies are tougher than Tracing the Trail.",
+    wordTarget: "1500-2000 words",
+    updatedAt: "2026-06-26",
+    editorialOwner: "Mistfall Hunter Wiki",
+    sourceNote:
+      "This quest guide uses community walkthrough data from June 2026 Open Beta, nerdschalk.com and xboxplay.games quest documentation.",
+    firstScreenAnswer:
+      "Accept Digging Deeper from Pip → deploy to Hallowgrove → follow blue waypoint to new designated location → clear stronger corrupted enemies → use the dig interaction at marked spots → extract and return to Pip to complete.",
+    heroImage: mediaRecords.hallowgroveEnvironment,
+    intentLinks: [
+      {
+        intent: "start",
+        label: "How do I start Digging Deeper?",
+        href: "#quest-start",
+        description: "Talk to Pip after completing Tracing the Trail."
+      },
+      {
+        intent: "enemies",
+        label: "What makes this quest harder?",
+        href: "#stronger-enemies",
+        description: "Enemies are tougher than Tracing the Trail — bring better gear."
+      },
+      {
+        intent: "build",
+        label: "What gear should I bring?",
+        href: "/builds/mercenary-beginner-build",
+        description: "Mid-tier build recommended — this is not a beginner quest anymore."
+      }
+    ],
+    sections: [
+      {
+        heading: "Quest Start",
+        body:
+          "Digging Deeper becomes available from Pip after completing Tracing the Trail. This is a follow-up investigation that sends you deeper into Hallowgrove. The quest structure is similar but the enemies are stronger and the designated location is in a more dangerous part of the map."
+      },
+      {
+        heading: "Stronger Enemies",
+        body:
+          "Unlike Tracing the Trail, Digging Deeper spawns stronger corrupted enemies around the investigation site. These enemies have more health, hit harder, and may include elite variants. A beginner build with white gear may struggle — bring at least blue gear with defensive affixes (Stoic recommended). Clear all enemies before digging."
+      },
+      {
+        heading: "Finding and Digging at the Location",
+        body:
+          "The designated location is marked by a blue waypoint on your map. Once you arrive, you'll see glowing dig spots on the ground (different from Tracing the Trail's interaction clues). Use the dig interaction at each marked spot. The digging animation is longer than Tracing the Trail's clues — you're vulnerable for 3-5 seconds per dig."
+      },
+      {
+        heading: "Extraction and Turn-In",
+        body:
+          "After digging up all clues, your quest updates to return to Pip. Extract from Hallowgrove (Return Chime or fixed exit) and speak to Pip at camp to complete. The quest reward is better than Tracing the Trail — expect Gyldenblod and possibly a gear piece."
+      },
+      {
+        heading: "Recommended Build",
+        body:
+          "Bring a mid-tier build — Mercenary with blue Sword and Shield (Bulwark + Stoic) or Blackarrow with blue Longbow (Ranged + Seeker). Do not attempt with white/green beginner gear unless you're confident in your combat skills. The enemies hit hard enough to punish undergeared players."
+      }
+    ],
+    checklists: [
+      {
+        title: "Digging Deeper Quest Checklist",
+        items: [
+          "Complete Tracing the Trail first (prerequisite).",
+          "Accept Digging Deeper from Pip.",
+          "Bring blue gear or better — enemies are tougher.",
+          "Deploy to Hallowgrove and locate the blue waypoint.",
+          "Clear ALL enemies before starting to dig.",
+          "Dig at each marked spot (vulnerable during animation).",
+          "Extract from Hallowgrove.",
+          "Return to Pip for quest reward."
+        ]
+      }
+    ],
+    commonMistakes: [
+      "Bringing beginner gear — these enemies are stronger than Tracing the Trail.",
+      "Starting to dig before clearing all enemies.",
+      "Staying to farm after quest completion.",
+      "Underestimating the enemy damage output."
+    ],
+    relatedLinks: [
+      {label: "Tracing the Trail Quest", href: "/news/tracing-the-trail"},
+      {label: "Beginner Guide", href: "/beginner-guide"},
+      {label: "Mercenary Beginner Build", href: "/builds/mercenary-beginner-build"},
+      {label: "Hallowgrove Map", href: "/maps/hallowgrove"}
+    ],
+    faqs: [
+      {
+        question: "Do I need to complete Tracing the Trail first?",
+        answer:
+          "Yes — Digging Deeper is a follow-up quest from Pip that unlocks after completing Tracing the Trail."
+      },
+      {
+        question: "What gear level is recommended for Digging Deeper?",
+        answer:
+          "At least blue gear with defensive affixes. The enemies are stronger than Tracing the Trail and white/green gear may not provide enough survivability."
+      }
+    ],
+    seo: {
+      title: "How to Complete Digging Deeper in Mistfall Hunter — Hallowgrove Guide (2026)",
+      description:
+        "Complete walkthrough for the Digging Deeper quest: find the Hallowgrove designated location, defeat stronger corrupted enemies, dig up clues, extract, and turn in to Pip. Build recommendations and enemy preparation tips.",
+      canonicalPath: "/news/digging-deeper",
+      keywords: ["Mistfall Hunter Digging Deeper", "Mistfall Hunter Hallowgrove designated location", "Mistfall Hunter quest guide", "Mistfall Hunter Pip quest", "Mistfall Hunter dig quest"]
     }
   },
   "patch-notes": {

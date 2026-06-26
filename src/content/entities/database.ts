@@ -32,9 +32,9 @@ const baseEntityPages: EntityPage[] = [
     weaknesses: ["Lower reach than ranged weapons", "Can lose tempo to kiting"],
     recommendedBuilds: ["Mercenary Beginner Build"],
     seo: {
-      title: "Mistfall Hunter Sword and Shield Guide - Weapon Role and Builds",
+      title: "Sword and Shield Guide — Best Defensive Weapon for Mercenary Beginners | Mistfall Hunter",
       description:
-        "Learn how Sword and Shield fits Mistfall Hunter builds, classes, defensive play, strengths, weaknesses, and related guides.",
+        "Complete Sword and Shield guide: the safest beginner weapon with 70% base block (100% with Bulwark), class fit (Mercenary), upgrade path, decision tables, and affix recommendations. Best defensive learning tool.",
       canonicalPath: "/weapons/sword-and-shield"
     },
     image: mediaRecords.mercenaryArt,
@@ -86,9 +86,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["Heavy pressure", "Punishes openings", "Threatens close-range enemies"],
     weaknesses: ["Committed swings", "Needs timing", "Can be punished by mobility"],
     seo: {
-      title: "Mistfall Hunter War Hammer Guide - Weapon Role and Builds",
+      title: "War Hammer Guide — Heavy Punish Weapon for Mercenary & Withered Knight | Mistfall Hunter",
       description:
-        "Learn War Hammer roles, recommended classes, strengths, weaknesses, and build links for Mistfall Hunter.",
+        "Complete War Hammer guide: heavy melee option for punishing openings, class compatibility (Mercenary, Withered Knight), commitment timing, strengths/weaknesses, and build links.",
       canonicalPath: "/weapons/war-hammer"
     },
     image: mediaRecords.gameplayTrailerFrame,
@@ -141,9 +141,9 @@ const baseEntityPages: EntityPage[] = [
     weaknesses: ["Vulnerable when collapsed on", "Requires spacing"],
     recommendedBuilds: ["Blackarrow Solo Build"],
     seo: {
-      title: "Mistfall Hunter Longbow Guide - Weapon Role and Builds",
+      title: "Longbow Guide — Best Ranged Weapon for Blackarrow Solo Scouting | Mistfall Hunter",
       description:
-        "Learn Longbow roles, Blackarrow synergy, solo route value, strengths, weaknesses, and related builds in Mistfall Hunter.",
+        "Complete Longbow guide: the definitive solo scouting weapon with Ranged affix, Blackarrow synergy (SS-tier solo), Archer vs Hunter specs, route decision tables, and disengage strategy.",
       canonicalPath: "/weapons/longbow"
     },
     image: mediaRecords.blackarrowArt,
@@ -197,9 +197,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["Good route-planning focus", "Connects resources and boss decisions"],
     weaknesses: ["Exact launch-version extraction points should be checked before committing rare gear"],
     seo: {
-      title: "Mistfall Hunter Hallowgrove Map - Routes, Resources and Extraction",
+      title: "Hallowgrove Map Guide — Best Beginner Map: Routes, Resources & Extraction | Mistfall Hunter",
       description:
-        "Plan Hallowgrove routes, resources, bosses, and extraction notes for Mistfall Hunter as verified map data becomes available.",
+        "Complete Hallowgrove map guide: the safest beginner map for learning routes, resource farming, boss approaches, and extraction timing. Route decision tables, recommended classes, risk levels, and farming strategy.",
       canonicalPath: "/maps/hallowgrove"
     },
     image: mediaRecords.hallowgroveEnvironment,
@@ -253,9 +253,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["Strong boss-guide connection", "Good candidate for route diagrams"],
     weaknesses: ["Exact routes should be rechecked after launch patches"],
     seo: {
-      title: "Mistfall Hunter Brandrgarde Map - Routes, Bosses and Resources",
+      title: "Brandrgarde Map Guide — High-Risk Fortress: Boss Routes, Loot & Team Play | Mistfall Hunter",
       description:
-        "Track Brandrgarde routes, bosses, resources, and extraction planning in Mistfall Hunter with source-aware updates.",
+        "Complete Brandrgarde map guide: high-commitment castle-region routes for boss preparation, team movement, and contested loot. Risk tables, class recommendations, and extraction discipline.",
       canonicalPath: "/maps/brandrgarde"
     },
     image: mediaRecords.brandrgardeEnvironment,
@@ -309,9 +309,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["Useful for route discipline", "Connects map decisions to class and build choices"],
     weaknesses: ["Exact route notes should be updated with launch-version screenshots"],
     seo: {
-      title: "Mistfall Hunter Solemn Needles Map - Routes and Extraction Notes",
+      title: "Solemn Needles Map Guide — Route Reading & Extraction Planning | Mistfall Hunter",
       description:
-        "Explore Solemn Needles map notes, routes, resources, and extraction planning for Mistfall Hunter.",
+        "Complete Solemn Needles map guide: learn route reading, identify bad rotations, plan safe exits, and manage risk before committing. Route decision tables, class fit, and extraction-first strategy.",
       canonicalPath: "/maps/solemn-needles"
     },
     image: mediaRecords.solemnNeedlesEnvironment,
@@ -366,9 +366,9 @@ const baseEntityPages: EntityPage[] = [
     weaknesses: ["Exact attack timings should be confirmed against launch-version gameplay"],
     recommendedBuilds: ["Mercenary Beginner Build"],
     seo: {
-      title: "Mistfall Hunter General Harald Guide - Boss Mechanics and Rewards",
+      title: "General Harald Boss Guide — Mechanics, Best Builds & Rewards | Mistfall Hunter",
       description:
-        "Prepare for General Harald in Mistfall Hunter with boss notes, recommended builds, route links, rewards, and version-aware updates.",
+        "Complete General Harald boss guide: preparation strategies, recommended builds (Mercenary Beginner, Seer Support), fight planning tables, recovery rules, and extraction after the boss objective.",
       canonicalPath: "/bosses/general-harald"
     },
     image: mediaRecords.undergroundRoute,
@@ -423,9 +423,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["Clear boss-prep intent", "Useful for comparing build readiness"],
     weaknesses: ["Mechanics should be updated after launch-version testing"],
     seo: {
-      title: "Mistfall Hunter Otto the Flesheater Guide - Boss Mechanics and Rewards",
+      title: "Otto the Flesheater Boss Guide — Mechanics, Team Comp & Rewards | Mistfall Hunter",
       description:
-        "Track Otto the Flesheater boss mechanics, rewards, recommended builds, and route links for Mistfall Hunter.",
+        "Complete Otto the Flesheater boss guide: commitment check strategies, recommended roles (Mercenary, Seer, Blackarrow), fight readiness assessment, team positioning, and when to reset vs extract.",
       canonicalPath: "/bosses/otto-the-flesheater"
     },
     image: mediaRecords.corruptedCavern,
@@ -480,9 +480,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["Directly tied to extraction intent", "Strong beginner-guide connection"],
     weaknesses: ["Exact spawn and fight details need verified route data"],
     seo: {
-      title: "Mistfall Hunter Returner Woodling Guide - Soul of Return and Extraction",
+      title: "Returner Woodling Guide — Soul of Return, Extraction Mechanics & Strategy | Mistfall Hunter",
       description:
-        "Learn how Returner Woodling connects to Soul of Return and extraction planning in Mistfall Hunter, with verified route details added over time.",
+        "Complete Returner Woodling guide: the key extraction-linked encounter, Soul of Return mechanics, how to summon and defeat, safe build recommendations, and extraction planning to leave with value.",
       canonicalPath: "/bosses/returner-woodling"
     },
     image: mediaRecords.hallowgroveEnvironment,
@@ -564,9 +564,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["Strong farming-guide intent", "Connects maps and builds"],
     weaknesses: ["Exact drop rates and routes need launch verification"],
     seo: {
-      title: "Mistfall Hunter Gyldenblod Guide - Farming, Uses and Routes",
+      title: "Gyldenblod Guide — Best Farming Routes, Spending Priority & Uses | Mistfall Hunter",
       description:
-        "Track Gyldenblod farming, uses, spending choices, map routes, and resource planning in Mistfall Hunter.",
+        "Complete Gyldenblod guide: farming route tables, spending priority (Core Build → Weapon → Gear Risk → Experiments), build upgrade priorities, map links, and extraction-first farming strategy.",
       canonicalPath: "/resources/gyldenblod"
     },
     image: mediaRecords.corruptedCavern,
@@ -602,9 +602,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["Connects farming to build planning", "Helps decide what to extract with"],
     weaknesses: ["Exact material locations and quantities should be checked against launch data"],
     seo: {
-      title: "Mistfall Hunter Materials Guide - Farming and Crafting Resources",
+      title: "Materials Guide — Farming Routes, Crafting & Upgrade Planning | Mistfall Hunter",
       description:
-        "Browse Mistfall Hunter materials, farming notes, crafting links, and upgrade planning.",
+        "Complete Materials guide: farming decision tables, material priority for upgrades, safe solo and team farming routes, extraction timing, and crafting links. Learn what to farm and when to extract.",
       canonicalPath: "/resources/materials"
     },
     image: mediaRecords.hallowgroveEnvironment,
@@ -633,9 +633,9 @@ const baseEntityPages: EntityPage[] = [
     strengths: ["High build relevance", "Useful for deciding what gear to risk"],
     weaknesses: ["Exact affix values are patch-sensitive"],
     seo: {
-      title: "Mistfall Hunter Affixes Guide - Gear Stats and Build Priorities",
+      title: "Affix Guide — Complete Gear Stat System: Best Affixes Per Class & Build | Mistfall Hunter",
       description:
-        "Track Mistfall Hunter affixes, gear stats, build priorities, and patch-sensitive notes for gear decisions.",
+        "Complete Affix guide: every affix explained (Bulwark, Valor, Stoic, Ranged, Eloquence, Tenacious, etc.), class-based affix priorities, spending and risk rules, gear evaluation framework, and patch-sensitive update notes.",
       canonicalPath: "/resources/affixes"
     },
     image: mediaRecords.gameplayTrailerFrame,

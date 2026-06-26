@@ -2,7 +2,7 @@ import {CategoryHubTemplate} from "@/components/templates/CategoryHubTemplate";
 import {JsonLd} from "@/components/seo/JsonLd";
 import {getAllEntityPages, getCategoryHub} from "@/lib/content";
 import {buildMetadata} from "@/lib/seo";
-import {breadcrumbSchema} from "@/lib/schema";
+import {breadcrumbSchema, itemListSchema} from "@/lib/schema";
 
 const page = getCategoryHub("weapons");
 
@@ -23,6 +23,15 @@ export default function WeaponsPage() {
     <>
       <CategoryHubTemplate page={page} childrenList={childrenList} />
       <JsonLd data={breadcrumbSchema([{labelKey: "Home", href: "/"}, {labelKey: "Weapons", href: "/weapons"}])} />
+      <JsonLd data={itemListSchema(
+        "Mistfall Hunter Weapons - Complete Weapon Guide List",
+        "All weapons in Mistfall Hunter with role fit, recommended classes, combat use cases, and related build links.",
+        childrenList.map((item, i) => ({
+          name: item.label,
+          url: `https://mistfallhunterwiki.online${item.href}`,
+          position: i + 1
+        }))
+      )} />
     </>
   );
 }

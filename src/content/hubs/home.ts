@@ -186,15 +186,18 @@ export const homeHub: HubPage = {
     }
   ],
   seo: {
-    title: "Mistfall Hunter Wiki - Guides, Builds, Classes, Weapons, Maps & Bosses",
+    title: "Mistfall Hunter Wiki — Best Builds, Class Tier List & Beginner Guide (2026)",
     description:
-      "Explore Mistfall Hunter guides, classes, builds, weapons, maps, bosses, resources, beginner tips, and FAQ for the dark fantasy PvPvE extraction RPG.",
+      "The most complete Mistfall Hunter wiki: S-Tier builds with specific affixes, class tier list based on June 2026 beta data, beginner extraction guide, weapon stats, boss strategies, and farming routes. Updated for launch.",
     canonicalPath: "/",
     keywords: [
       "Mistfall Hunter Wiki",
       "Mistfall Hunter guide",
       "Mistfall Hunter builds",
-      "Mistfall Hunter classes"
+      "Mistfall Hunter tier list",
+      "Mistfall Hunter beginner guide",
+      "Mistfall Hunter classes",
+      "Mistfall Hunter extraction"
     ]
   },
   faqs: siteFaqs

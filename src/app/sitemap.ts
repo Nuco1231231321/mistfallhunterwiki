@@ -15,7 +15,10 @@ const staticRoutes = [
   "/faq",
   "/news",
   "/news/launch-tracking",
-  "/news/patch-notes"
+  "/news/patch-notes",
+  "/news/tracing-the-trail",
+  "/news/the-way-out",
+  "/news/digging-deeper"
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

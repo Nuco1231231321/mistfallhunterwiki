@@ -2,7 +2,7 @@ import {CategoryHubTemplate} from "@/components/templates/CategoryHubTemplate";
 import {JsonLd} from "@/components/seo/JsonLd";
 import {getAllEntityPages, getCategoryHub} from "@/lib/content";
 import {buildMetadata} from "@/lib/seo";
-import {breadcrumbSchema} from "@/lib/schema";
+import {breadcrumbSchema, itemListSchema} from "@/lib/schema";
 
 const page = getCategoryHub("maps");
 
@@ -23,6 +23,15 @@ export default function MapsPage() {
     <>
       <CategoryHubTemplate page={page} childrenList={childrenList} />
       <JsonLd data={breadcrumbSchema([{labelKey: "Home", href: "/"}, {labelKey: "Maps", href: "/maps"}])} />
+      <JsonLd data={itemListSchema(
+        "Mistfall Hunter Maps - Complete Map Guide List",
+        "All Mistfall Hunter maps with route planning, extraction points, boss locations, and resource farming zones.",
+        childrenList.map((item, i) => ({
+          name: item.label,
+          url: `https://mistfallhunterwiki.online${item.href}`,
+          position: i + 1
+        }))
+      )} />
     </>
   );
 }

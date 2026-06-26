@@ -3,7 +3,7 @@ import {ClassDetailTemplate} from "@/components/templates/ClassDetailTemplate";
 import {JsonLd} from "@/components/seo/JsonLd";
 import {getAllEntityPages, getEntityPage} from "@/lib/content";
 import {buildMetadata} from "@/lib/seo";
-import {breadcrumbSchema, faqSchema, imageObjectSchema} from "@/lib/schema";
+import {articleSchema, breadcrumbSchema, faqSchema, imageObjectSchema} from "@/lib/schema";
 
 type Props = {params: Promise<{slug: string}>};
 
@@ -29,6 +29,7 @@ export default async function ResourcePage({params}: Props) {
     <>
       <ClassDetailTemplate page={page} />
       <JsonLd data={breadcrumbSchema([{labelKey: "Home", href: "/"}, {labelKey: "Resources", href: "/resources"}, {labelKey: page.name, href: `/resources/${page.slug}`}])} />
+      <JsonLd data={articleSchema(page.seo, `Mistfall Hunter ${page.name} Guide`, `/resources/${page.slug}`, page.image, page.updatedAt, page.updatedAt)} />
       <JsonLd data={faqSchema(page.faqs)} />
       <JsonLd data={imageObjectSchema(page.image)} />
     </>

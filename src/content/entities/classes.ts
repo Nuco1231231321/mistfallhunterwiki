@@ -86,11 +86,11 @@ export const classPages: EntityPage[] = [
     recommendedBuilds: ["Mercenary Beginner Build"],
     bestScenarios: ["First class choice", "Learning boss timings", "Holding space for a team"],
     seo: {
-      title: "Mistfall Hunter Mercenary Guide - Skills, Weapons, Builds and Tips",
+      title: "Mercenary Guide — Best Beginner Class: 100% Block Build, Sword & Shield | Mistfall Hunter",
       description:
-        "Learn how to play Mercenary in Mistfall Hunter with role notes, recommended weapons, beginner build links, strengths, weaknesses, and FAQ.",
+        "Complete Mercenary guide: the safest beginner class with Bulwark 100% block, Sword & Shield build, War Hammer options, affix priorities (Stoic + Valor), talent tree, matchup tips, and extraction strategy. June 2026 beta.",
       canonicalPath: "/classes/mercenary",
-      keywords: ["Mistfall Hunter Mercenary", "Mistfall Hunter Mercenary guide", "Mercenary build"]
+      keywords: ["Mistfall Hunter Mercenary", "Mistfall Hunter Mercenary guide", "Mercenary beginner build", "Mistfall Hunter best beginner class", "Mistfall Hunter Sword and Shield"]
     },
     image: mediaRecords.mercenaryArt,
     imageSlots: [
@@ -193,11 +193,11 @@ export const classPages: EntityPage[] = [
     recommendedBuilds: ["Sorcerer Control Build"],
     bestScenarios: ["Team fights", "Boss windows", "Mid-range control"],
     seo: {
-      title: "Mistfall Hunter Sorcerer Guide - Skills, Weapons, Builds and Tips",
+      title: "Sorcerer Guide — Best Ranged DPS: Elemental & Stardust Builds | Mistfall Hunter",
       description:
-        "Learn Mistfall Hunter Sorcerer roles, recommended weapons, build direction, strengths, weaknesses, positioning tips, and FAQ.",
+        "Complete Sorcerer guide: the highest-upside class with Elemental (AoE control) and Stardust (burst) specs, Valor + Eloquence affixes, spell combos, positioning tips, and matchup analysis. S-tier in June 2026 beta.",
       canonicalPath: "/classes/sorcerer",
-      keywords: ["Mistfall Hunter Sorcerer", "Mistfall Hunter Sorcerer guide", "Sorcerer build"]
+      keywords: ["Mistfall Hunter Sorcerer", "Mistfall Hunter Sorcerer guide", "Sorcerer build", "Mistfall Hunter best class", "Mistfall Hunter Elemental build"]
     },
     image: mediaRecords.sorcererArt,
     imageSlots: [
@@ -300,11 +300,11 @@ export const classPages: EntityPage[] = [
     recommendedBuilds: ["Blackarrow Solo Build"],
     bestScenarios: ["Solo extraction", "Map scouting", "Opening damage before melee commits"],
     seo: {
-      title: "Mistfall Hunter Blackarrow Guide - Skills, Weapons, Builds and Solo Tips",
+      title: "Blackarrow Guide — Best Solo Class: Longbow Build, Scouting & Extraction | Mistfall Hunter",
       description:
-        "Learn Mistfall Hunter Blackarrow with ranged playstyle notes, solo build links, weapon recommendations, strengths, weaknesses, and FAQ.",
+        "Complete Blackarrow guide: the strongest solo class with Ranged + Seeker affixes, Archer vs Hunter specs, Paralysis Arrow + Barbed Arrow combos, route safety rules, and solo extraction strategy. SS-tier solo in June 2026 beta.",
       canonicalPath: "/classes/blackarrow",
-      keywords: ["Mistfall Hunter Blackarrow", "Mistfall Hunter Blackarrow guide", "Blackarrow solo build"]
+      keywords: ["Mistfall Hunter Blackarrow", "Mistfall Hunter Blackarrow guide", "Blackarrow solo build", "Mistfall Hunter best solo class", "Mistfall Hunter Longbow"]
     },
     image: mediaRecords.blackarrowArt,
     imageSlots: [
@@ -407,11 +407,11 @@ export const classPages: EntityPage[] = [
     recommendedBuilds: ["Shadowstrix PvP Build"],
     bestScenarios: ["PvP picks", "Ambush routes", "Punishing isolated enemies"],
     seo: {
-      title: "Mistfall Hunter Shadowstrix Guide - Skills, Weapons, Builds and PvP Tips",
+      title: "Shadowstrix Guide — Best PvP Assassin: Dagger & Dual Blades Builds | Mistfall Hunter",
       description:
-        "Learn Mistfall Hunter Shadowstrix with assassin playstyle notes, recommended weapons, build links, strengths, weaknesses, and FAQ.",
+        "Complete Shadowstrix guide: the strongest PvP assassin with Valor + Stoic + Fervor affixes, stealth burst combos, Dagger vs Dual Blades comparison, engage/disengage rules, and PvP matchup analysis. S-tier PvP in June 2026 beta.",
       canonicalPath: "/classes/shadowstrix",
-      keywords: ["Mistfall Hunter Shadowstrix", "Mistfall Hunter Shadowstrix guide", "Shadowstrix build"]
+      keywords: ["Mistfall Hunter Shadowstrix", "Mistfall Hunter Shadowstrix guide", "Shadowstrix build", "Mistfall Hunter best PvP class", "Mistfall Hunter assassin build"]
     },
     image: mediaRecords.shadowstrixArt,
     imageSlots: [
@@ -514,11 +514,11 @@ export const classPages: EntityPage[] = [
     recommendedBuilds: ["Seer Trio Support Build"],
     bestScenarios: ["Trio fights", "Boss preparation", "Team recovery windows"],
     seo: {
-      title: "Mistfall Hunter Seer Guide - Skills, Weapons, Builds and Support Tips",
+      title: "Seer Guide — Best Support Class: Reverend Healer Build for Trios | Mistfall Hunter",
       description:
-        "Learn Mistfall Hunter Seer with support playstyle notes, recommended weapons, trio build links, strengths, weaknesses, and FAQ.",
+        "Complete Seer guide: the strongest support class with Reverend (shields + sustain) and Blasphemer (hybrid) specs, Eloquence + Valor affixes, support timing rules, and trio composition recommendations. A+ tier in trios.",
       canonicalPath: "/classes/seer",
-      keywords: ["Mistfall Hunter Seer", "Mistfall Hunter Seer guide", "Seer support build"]
+      keywords: ["Mistfall Hunter Seer", "Mistfall Hunter Seer guide", "Seer support build", "Mistfall Hunter healer build", "Mistfall Hunter trio support"]
     },
     image: mediaRecords.seerArt,
     imageSlots: [
@@ -614,11 +614,11 @@ export const classPages: EntityPage[] = [
     recommendedBuilds: ["Withered Knight Solo Build"],
     bestScenarios: ["Solo build testing", "Frontline role comparison", "Affix planning"],
     seo: {
-      title: "Mistfall Hunter Withered Knight Guide - Build, Affixes and Solo Tips",
+      title: "Withered Knight Guide — New Greatsword Class: Sigil Build, Talents & Combos | Mistfall Hunter",
       description:
-        "Track Mistfall Hunter Withered Knight with role notes, solo build direction, affix planning, strengths, weaknesses, and evidence-aware updates.",
+        "Complete Withered Knight guide: the new heavy defensive fighter with unique sigil-detonation mechanic (Withering Sigils → Reckoning), Tenacious + Fervid affixes, Parry timing, Thorn Guide grapple, and solo build direction. June 2026 beta.",
       canonicalPath: "/classes/withered-knight",
-      keywords: ["Mistfall Hunter Withered Knight", "Withered Knight build", "Mistfall Hunter Withered Knight guide"]
+      keywords: ["Mistfall Hunter Withered Knight", "Withered Knight build", "Mistfall Hunter Withered Knight guide", "Withered Knight sigil build", "Mistfall Hunter new class"]
     },
     image: mediaRecords.witheredKnightTrailer,
     imageSlots: [

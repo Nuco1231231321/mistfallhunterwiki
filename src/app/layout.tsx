@@ -5,7 +5,7 @@ import Script from "next/script";
 import {SiteFooter} from "@/components/navigation/SiteFooter";
 import {SiteHeader} from "@/components/navigation/SiteHeader";
 import {JsonLd} from "@/components/seo/JsonLd";
-import {websiteSchema} from "@/lib/schema";
+import {organizationSchema, websiteSchema} from "@/lib/schema";
 import "./globals.css";
 
 const GA_MEASUREMENT_ID = "G-8RDBV6VKSK";
@@ -43,6 +43,7 @@ export default async function RootLayout({
           <main id="main">{children}</main>
           <SiteFooter />
           <JsonLd data={websiteSchema()} />
+          <JsonLd data={organizationSchema()} />
         </NextIntlClientProvider>
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}

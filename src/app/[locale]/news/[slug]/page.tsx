@@ -8,7 +8,7 @@ import {articleSchema, breadcrumbSchema, faqSchema} from "@/lib/schema";
 type Props = {params: Promise<{slug: string}>};
 
 export function generateStaticParams() {
-  return [{slug: "launch-tracking"}, {slug: "patch-notes"}];
+  return [{slug: "launch-tracking"}, {slug: "patch-notes"}, {slug: "tracing-the-trail"}, {slug: "the-way-out"}, {slug: "digging-deeper"}];
 }
 
 export async function generateMetadata({params}: Props) {

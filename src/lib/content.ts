@@ -65,11 +65,11 @@ export function getFaqPage() {
     ],
     faqs: siteFaqs,
     seo: {
-      title: "Mistfall Hunter FAQ - Classes, Builds, Solo Play and Extraction",
+      title: "Mistfall Hunter FAQ — Answers to Classes, Builds, Solo Play, Extraction & More (2026)",
       description:
-        "Find answers to Mistfall Hunter FAQ topics including classes, builds, solo play, extraction, resources, maps, and bosses.",
+        "Comprehensive FAQ answering the most common Mistfall Hunter questions: best beginner class, best solo class, best builds, how extraction works, weapon choices, affix priorities, boss strategies, and farming routes. Updated June 2026.",
       canonicalPath: "/faq",
-      keywords: ["Mistfall Hunter FAQ", "Mistfall Hunter questions", "Mistfall Hunter guide"]
+      keywords: ["Mistfall Hunter FAQ", "Mistfall Hunter questions", "Mistfall Hunter guide", "Mistfall Hunter help", "Mistfall Hunter beginner questions"]
     }
   };
 }

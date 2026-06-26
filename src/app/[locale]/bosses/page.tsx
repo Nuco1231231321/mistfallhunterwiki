@@ -2,7 +2,7 @@ import {CategoryHubTemplate} from "@/components/templates/CategoryHubTemplate";
 import {JsonLd} from "@/components/seo/JsonLd";
 import {getAllEntityPages, getCategoryHub} from "@/lib/content";
 import {buildMetadata} from "@/lib/seo";
-import {breadcrumbSchema} from "@/lib/schema";
+import {breadcrumbSchema, itemListSchema} from "@/lib/schema";
 
 const page = getCategoryHub("bosses");
 
@@ -23,6 +23,15 @@ export default function BossesPage() {
     <>
       <CategoryHubTemplate page={page} childrenList={childrenList} />
       <JsonLd data={breadcrumbSchema([{labelKey: "Home", href: "/"}, {labelKey: "Bosses", href: "/bosses"}])} />
+      <JsonLd data={itemListSchema(
+        "Mistfall Hunter Bosses - Complete Boss Guide List",
+        "All Mistfall Hunter boss encounters with mechanics, rewards, recommended builds, and preparation guides.",
+        childrenList.map((item, i) => ({
+          name: item.label,
+          url: `https://mistfallhunterwiki.online${item.href}`,
+          position: i + 1
+        }))
+      )} />
     </>
   );
 }

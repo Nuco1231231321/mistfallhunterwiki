@@ -161,11 +161,11 @@ export const categoryHubs: Record<string, HubPage> = {
       }
     ],
     seo: {
-      title: "Mistfall Hunter Classes - All Classes, Roles and Best Picks",
+      title: "Mistfall Hunter Classes — All 6 Classes Compared: Roles, Difficulty & Best Picks (2026)",
       description:
-        "Compare Mistfall Hunter classes including Mercenary, Sorcerer, Blackarrow, Shadowstrix, Seer, and Withered Knight by role, difficulty, weapons, and builds.",
+        "Complete class comparison: Mercenary (best beginner), Sorcerer (highest DPS), Blackarrow (best solo), Shadowstrix (best PvP), Seer (best support), Withered Knight (new). Role, difficulty, solo/team value, and recommended weapons for every class.",
       canonicalPath: "/classes",
-      keywords: ["Mistfall Hunter classes", "Mistfall Hunter best class", "Mistfall Hunter class guide"]
+      keywords: ["Mistfall Hunter classes", "Mistfall Hunter best class", "Mistfall Hunter class guide", "Mistfall Hunter all classes", "Mistfall Hunter class comparison"]
     },
     faqs: siteFaqs.slice(3, 11)
   },
@@ -283,11 +283,11 @@ export const categoryHubs: Record<string, HubPage> = {
       }
     ],
     seo: {
-      title: "Mistfall Hunter Weapons - Best Weapons, Roles and Build Links",
+      title: "Mistfall Hunter Weapons — All Weapons Compared: Sword & Shield, War Hammer, Longbow (2026)",
       description:
-        "Explore Mistfall Hunter weapons, recommended classes, combat roles, strengths, weaknesses, and build links for the extraction RPG.",
+        "Complete weapon comparison: Sword and Shield (best defensive, beginner-friendly), War Hammer (heavy punish), Longbow (best solo scouting). Class compatibility, combat roles, use cases, and build links for every weapon.",
       canonicalPath: "/weapons",
-      keywords: ["Mistfall Hunter weapons", "Mistfall Hunter best weapons", "Mistfall Hunter weapon guide"]
+      keywords: ["Mistfall Hunter weapons", "Mistfall Hunter best weapons", "Mistfall Hunter weapon guide", "Mistfall Hunter Sword and Shield", "Mistfall Hunter Longbow"]
     },
     faqs: siteFaqs.slice(7, 13)
   },
@@ -436,11 +436,11 @@ export const categoryHubs: Record<string, HubPage> = {
       }
     ],
     seo: {
-      title: "Mistfall Hunter Builds - Best Solo, PvE, PvP and Beginner Builds",
+      title: "Mistfall Hunter Builds — Best Solo, PvP, Beginner & Team Builds with Specific Affixes (2026)",
       description:
-        "Browse Mistfall Hunter builds with core loops, weapon priorities, skill priorities, affixes, rotations, weaknesses, alternatives, and patch notes.",
+        "Complete build collection: Mercenary 100% Block (Bulwark), Blackarrow Solo (Ranged + Seeker), Seer Trio Support (Eloquence + Valor), Withered Knight Sigil (Tenacious + Fervid). Each build includes specific affix names, talent trees, combat rotations, and gear thresholds.",
       canonicalPath: "/builds",
-      keywords: ["Mistfall Hunter builds", "Mistfall Hunter best build", "Mistfall Hunter solo build"]
+      keywords: ["Mistfall Hunter builds", "Mistfall Hunter best build", "Mistfall Hunter solo build", "Mistfall Hunter affix build", "Mistfall Hunter beginner build"]
     },
     faqs: siteFaqs.slice(4, 12)
   },
@@ -558,11 +558,11 @@ export const categoryHubs: Record<string, HubPage> = {
       }
     ],
     seo: {
-      title: "Mistfall Hunter Maps - Locations, Extraction Points and Resource Routes",
+      title: "Mistfall Hunter Maps — Hallowgrove, Brandrgarde & Solemn Needles: Routes, Exits & Bosses (2026)",
       description:
-        "Explore Mistfall Hunter maps, extraction planning, boss routes, risk zones, and resource locations.",
+        "Complete map guides: Hallowgrove (best beginner map, safe routes), Brandrgarde (high-risk fortress, boss routes), Solemn Needles (route reading, extraction planning). Route tables, risk levels, recommended classes, and exit strategies.",
       canonicalPath: "/maps",
-      keywords: ["Mistfall Hunter maps", "Mistfall Hunter map guide", "Mistfall Hunter extraction points"]
+      keywords: ["Mistfall Hunter maps", "Mistfall Hunter map guide", "Mistfall Hunter extraction points", "Mistfall Hunter Hallowgrove", "Mistfall Hunter Brandrgarde"]
     },
     faqs: siteFaqs.slice(9, 14)
   },
@@ -680,11 +680,11 @@ export const categoryHubs: Record<string, HubPage> = {
       }
     ],
     seo: {
-      title: "Mistfall Hunter Bosses - Boss Guides, Rewards and Fight Prep",
+      title: "Mistfall Hunter Bosses — General Harald, Otto & Returner Woodling: Mechanics & Rewards (2026)",
       description:
-        "Find Mistfall Hunter boss guides, locations, rewards, recommended builds, mechanics, and preparation notes.",
+        "Complete boss guides: General Harald (frontline timing, safe recovery), Otto the Flesheater (positioning, team discipline), Returner Woodling (extraction-linked, Soul of Return). Prep tables, recommended builds, and recovery strategies.",
       canonicalPath: "/bosses",
-      keywords: ["Mistfall Hunter bosses", "Mistfall Hunter boss guide", "Mistfall Hunter boss rewards"]
+      keywords: ["Mistfall Hunter bosses", "Mistfall Hunter boss guide", "Mistfall Hunter boss rewards", "Mistfall Hunter General Harald", "Mistfall Hunter Returner Woodling"]
     },
     faqs: siteFaqs.slice(12, 16)
   },
@@ -767,21 +767,24 @@ export const categoryHubs: Record<string, HubPage> = {
       }
     ],
     seo: {
-      title: "Mistfall Hunter Resources - Materials, Gyldenblod, Affixes and Farming",
+      title: "Mistfall Hunter Resources — Gyldenblod Farming, Materials, Affix Guide & Gear System (2026)",
       description:
-        "Browse Mistfall Hunter resources, materials, Gyldenblod farming, affixes, gear rarity, crafting, and farming routes.",
+        "Complete resource guides: Gyldenblod farming routes and spending priority, Materials for crafting/upgrades, Affix system explained (Bulwark, Valor, Stoic, etc.), gear rarity tier list, and extraction-first farming strategy.",
       canonicalPath: "/resources",
-      keywords: ["Mistfall Hunter resources", "Mistfall Hunter Gyldenblod", "Mistfall Hunter materials"]
+      keywords: ["Mistfall Hunter resources", "Mistfall Hunter Gyldenblod", "Mistfall Hunter materials", "Mistfall Hunter affix guide", "Mistfall Hunter farming"]
     },
     faqs: siteFaqs.slice(9, 15)
   },
   news: {
     slug: "news",
     locale: "en",
-    title: "Mistfall Hunter News and Updates",
+    title: "Mistfall Hunter News, Updates & Quest Guides",
     intro:
-      "Follow Mistfall Hunter patch notes, beta updates, release information, and guide-impacting balance changes.",
+      "Follow Mistfall Hunter patch notes, beta updates, release information, guide-impacting balance changes, and step-by-step quest walkthroughs.",
     featuredLinks: [
+      {label: "Tracing the Trail Quest", href: "/news/tracing-the-trail", description: "Step-by-step walkthrough: find Pip, investigate the Hallowgrove designated location, and complete the quest.", image: mediaRecords.hallowgroveEnvironment},
+      {label: "The Way Out Quest", href: "/news/the-way-out", description: "Complete extraction quest guide: find Return Chime, defeat Returner Woodling, and extract safely.", image: mediaRecords.hallowgroveEnvironment},
+      {label: "Digging Deeper Quest", href: "/news/digging-deeper", description: "Follow-up investigation quest with stronger enemies and dig mechanics.", image: mediaRecords.hallowgroveEnvironment},
       {label: "Launch Tracking", href: "/news/launch-tracking", description: "Release and launch-window notes collected in one update page.", image: mediaRecords.steamLibraryHero},
       {label: "Patch Notes", href: "/news/patch-notes", description: "Balance changes that affect classes, builds, weapons, routes, and resource farming.", image: mediaRecords.gameplayTrailerFrame}
     ],
@@ -797,11 +800,11 @@ export const categoryHubs: Record<string, HubPage> = {
       }
     ],
     seo: {
-      title: "Mistfall Hunter News - Updates, Patch Notes and Release Info",
+      title: "Mistfall Hunter News — Quest Guides, Patch Notes & Updates (2026)",
       description:
-        "Read Mistfall Hunter news, patch notes, beta updates, release information, and balance changes that affect guides and builds.",
+        "Mistfall Hunter news hub: step-by-step quest walkthroughs (Tracing the Trail, The Way Out, Digging Deeper), patch notes, launch tracking, and balance changes that affect class guides, builds, and farming routes.",
       canonicalPath: "/news",
-      keywords: ["Mistfall Hunter news", "Mistfall Hunter patch notes", "Mistfall Hunter updates"]
+      keywords: ["Mistfall Hunter news", "Mistfall Hunter quest guide", "Mistfall Hunter patch notes", "Mistfall Hunter updates", "Mistfall Hunter walkthrough"]
     },
     faqs: siteFaqs.slice(10, 16)
   }
